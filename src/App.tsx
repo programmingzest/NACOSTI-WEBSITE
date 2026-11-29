@@ -6,6 +6,7 @@ import ResourcePage from './pages/ResourcePage'
 import ResourceDownloadsPage from './pages/ResourceDownloadsPage'
 import ContactPage from './pages/ContactPage'
 import NewsPage from './pages/NewsPage'
+import NewsStoryPage from './pages/NewsStoryPage'
 import './App.css'
 import { initializeAnalytics, trackEvent } from './lib/analytics'
 import { FloatingActions } from './components/FloatingActions'
@@ -67,6 +68,7 @@ export default function App() {
       <Routes>
         <Route path="/" element={<LandingPage />} />
         <Route path="/app" element={<AppPage />} />
+        <Route path="/app/news/:slug" element={<NewsStoryPage />} />
         <Route path="/app/news" element={<NewsPage />} />
         <Route path="/app/resource/resources-downloads/" element={<ResourceDownloadsPage />} />
         <Route path="/app/resource/*" element={<ResourcePage />} />
