@@ -1,57 +1,147 @@
 [
   {
+    "slug": "nacosti-strengthens-research-ethics-and-integrity-capacity-through-five-day-training",
     "title": "NACOSTI Strengthens Research Ethics and Integrity Capacity through Five-day Training",
     "tag": "Research Ethics",
     "date": "24 September 2026",
     "image": "https://www.nacosti.go.ke/wp-content/uploads/2026/09/stakeholders-registering.jpg",
     "excerpt": "A national training programme brought together research and ethics professionals to strengthen responsible research practice in Kenya.",
     "details": "The five-day programme covered research governance, ethics review, informed consent, vulnerable populations, research integrity and security, community engagement, and institutional review procedures. Sessions also considered emerging issues such as open science, synthetic biology, big data, and artificial intelligence.",
-    "href": "https://www.nacosti.go.ke/nacosti-strengthens-research-ethics-and-integrity-capacity-through-five-day-training/"
+    "sections": [
+      {
+        "title": "Strengthening research practice",
+        "body": "NACOSTI convened the five-day Research Ethics and Integrity Capacity Strengthening Programme from 14 to 18 September 2026. It brought together researchers, ethics committees, universities, research institutions, State Corporations and TVET institutions to support responsible research practice across Kenya."
+      },
+      {
+        "title": "What the programme covered",
+        "body": "The sessions addressed national and international research governance, ethical principles, informed consent, research involving vulnerable populations and animals, protocol review, responsible research design, community engagement, research integrity and research security. Participants also discussed institutional oversight and the development of standard operating procedures for research ethics committees."
+      },
+      {
+        "title": "Considering emerging issues",
+        "body": "Group work and panel discussions explored changing research priorities and funding, ethics dumping, open science, synthetic biology, cloning, big data and artificial intelligence. Practical case studies and shared institutional experiences helped participants consider how these issues affect ethical decision-making and the protection of research participants and communities."
+      }
+    ],
+    "href": "/app/news/nacosti-strengthens-research-ethics-and-integrity-capacity-through-five-day-training"
   },
   {
+    "slug": "africa-rallies-to-inspire-next-generation-nuclear-scientists",
     "title": "Africa Rallies to Inspire Next-Generation Nuclear Scientists",
     "tag": "Science Education",
     "date": "10 September 2026",
     "image": "https://www.nacosti.go.ke/wp-content/uploads/2026/09/word-image-21630-1-300x200.jpeg",
     "excerpt": "A regional gathering focused on introducing young people to nuclear science and expanding Africa's future scientific workforce.",
     "details": "The meeting advanced IAEA project RAF0065, which supports science outreach across African member states. Delegates discussed early exposure for secondary-school students, mentorship, teacher development, and wider participation by women and young people, while highlighting peaceful applications including healthcare, agriculture, and water management.",
-    "href": "https://www.nacosti.go.ke/africa-rallies-to-inspire-next-generation-nuclear-scientists/"
+    "sections": [
+      {
+        "title": "A regional outreach effort",
+        "body": "From 31 August to 4 September 2026, Kenya hosted educators, researchers, policymakers and scientists to discuss ways to introduce young people to nuclear science and technology. The discussions supported IAEA Technical Cooperation Project RAF0065, a human-capital initiative involving 44 African Member States."
+      },
+      {
+        "title": "Building awareness from school",
+        "body": "Delegates emphasized that learners should encounter these fields before reaching university, with clear information about education and career pathways. Outreach, teacher development and mentorship can help address misconceptions and show the peaceful uses of nuclear science, including applications in healthcare, agriculture, soil conservation and groundwater management."
+      },
+      {
+        "title": "Growing an inclusive talent pipeline",
+        "body": "Participants discussed connecting schools, universities, research institutions and industry through mentorship, practical learning and teacher-training activities. The meeting also highlighted the importance of involving women and young people and concluded with plans for an African Education Outreach Network to support shared learning and cross-border collaboration."
+      }
+    ],
+    "href": "/app/news/africa-rallies-to-inspire-next-generation-nuclear-scientists"
   },
   {
+    "slug": "ppb-regulatory-notice-concurrent-submission-pilot-framework-for-clinical-trial-applications",
     "title": "PPB Regulatory Notice: Concurrent Submission Pilot Framework for Clinical Trial Applications",
     "tag": "Research Regulation",
     "date": "14 August 2026",
     "image": "https://www.nacosti.go.ke/wp-content/uploads/2026/08/News_PPB_Concurrent_Submission_Pilot_featured.jpg",
     "excerpt": "A Pharmacy and Poisons Board pilot allows clinical-trial applications to move through regulatory and ethics review in parallel.",
     "details": "Applicants in the pilot submit the same complete application to the PPB and a participating ethics committee within five working days. The initial participating committees are KEMRI SERU and MTRH IREC. Ethics approval remains required before the PPB can issue final authorization.",
-    "href": "https://www.nacosti.go.ke/ppb-regulatory-notice-concurrent-submission-pilot-framework-for-clinical-trial-applications/"
+    "sections": [
+      {
+        "title": "How the pilot works",
+        "body": "The Pharmacy and Poisons Board (PPB) announced a concurrent-submission pilot for clinical-trial applications on 14 August 2026. Applicants submit the same complete application to a participating ethics committee and the PPB within five working days, allowing regulatory and ethics reviews to proceed in parallel."
+      },
+      {
+        "title": "Participating ethics committees",
+        "body": "The pilot initially covers the KEMRI Scientific and Ethics Review Unit (SERU) and the Moi Teaching and Referral Hospital Institutional Research and Ethics Committee (MTRH IREC). Applicants working with other committees should confirm the applicable process with the PPB."
+      },
+      {
+        "title": "Applicant responsibilities and approval",
+        "body": "Applicants should retain proof of submission, respond to questions from both reviewers, share amended documents with both bodies and provide the PPB with the final ethics decision. The parallel process does not remove the ethics requirement: the PPB must receive ethics approval or a recommendation and complete its regulatory review before issuing final authorization."
+      }
+    ],
+    "href": "/app/news/ppb-regulatory-notice-concurrent-submission-pilot-framework-for-clinical-trial-applications"
   },
   {
+    "slug": "nacosti-hosts-iaea-regional-meeting-on-climate-land-use-energy-and-water-systems",
     "title": "IAEA Regional Meeting on Climate, Land-Use, Energy and Water Systems Opens in Nairobi",
     "tag": "Regional Partnerships",
     "date": "5 August 2026",
     "image": "https://www.nacosti.go.ke/wp-content/uploads/2026/08/REP-IEAE-scaled.jpg",
     "excerpt": "Nairobi hosted an African regional meeting on coordinated planning across climate, land use, energy, and water systems.",
     "details": "Convened by NACOSTI with EPRA and the IAEA under AFRA, the five-day meeting brought together delegates from 20 African countries. Participants worked on integrated planning scenarios, modelling approaches, data-sharing principles, and a priority matrix and action plan to guide future regional cooperation.",
-    "href": "https://www.nacosti.go.ke/nacosti-hosts-iaea-regional-meeting-on-climate-land-use-energy-and-water-systems/"
+    "sections": [
+      {
+        "title": "Regional meeting in Nairobi",
+        "body": "NACOSTI, the Energy and Petroleum Regulatory Authority (EPRA) and the International Atomic Energy Agency (IAEA) convened a five-day regional meeting on climate, land use, energy and water systems in Nairobi from 3 August 2026. The work took place under the African Regional Cooperative Agreement (AFRA) and brought together delegates from 20 African countries."
+      },
+      {
+        "title": "Planning across connected systems",
+        "body": "Participants considered how climate, land use, energy and water decisions affect one another, and discussed integrated planning approaches and modelling tools. Speakers highlighted the role of evidence-based policy, regional cooperation and local capacity in responding to development challenges."
+      },
+      {
+        "title": "Expected outcomes",
+        "body": "The meeting aimed to help participants develop policy questions, planning scenarios and practical approaches for coordinated decision-making. Planned outputs included a draft priority matrix, scenario specification sheets, governance and data-sharing principles, and a 12-month action plan for continued cooperation."
+      }
+    ],
+    "href": "/app/news/nacosti-hosts-iaea-regional-meeting-on-climate-land-use-energy-and-water-systems"
   },
   {
+    "slug": "kenya-aligns-partners-for-stri4society-2026",
     "title": "Kenya Aligns Partners for STRI4Society 2026",
     "tag": "Innovation",
     "date": "May 2026",
     "image": "https://www.nacosti.go.ke/wp-content/uploads/2026/05/Pasted-image-53-1200x692.jpg",
     "excerpt": "Government, academic, industry, and development partners met to strengthen collaboration ahead of STRI4Society Week.",
     "details": "The Nairobi engagement focused on aligning partners and mobilizing support to connect research with national development priorities. STRI4Society Week was planned for 18–22 May 2026 at the Kenyatta International Convention Centre, with policy discussions, innovation exhibitions, and youth-focused activities.",
-    "href": "https://www.nacosti.go.ke/kenya-aligns-partners-for-stri4society-2026/"
+    "sections": [
+      {
+        "title": "Partners align ahead of STRI4Society Week",
+        "body": "A Nairobi breakfast meeting brought together government, academia, industry, private-sector and development partners to strengthen collaboration ahead of STRI4Society Week 2026. Led by Principal Secretary Prof. Shaukat Abdulrazak, the engagement focused on mobilizing support and linking science, research and innovation with national priorities."
+      },
+      {
+        "title": "Connecting research and real-world outcomes",
+        "body": "Participants discussed investment in science and innovation, stronger institutional capacity and ways to translate research into practical benefits. Leaders from NACOSTI, the National Research Fund and the Kenya National Innovation Agency highlighted collaboration among researchers, policymakers, industry and investors as important to scaling useful ideas."
+      },
+      {
+        "title": "A national platform",
+        "body": "The week was scheduled for 18–22 May 2026 at the Kenyatta International Convention Centre under the theme “Igniting Innovation: Bridging Science and Society for Sustainable Development.” Its programme was expected to include policy dialogues, keynote sessions, innovation exhibitions and youth activities such as STEM mentorship and innovation challenges."
+      }
+    ],
+    "href": "/app/news/kenya-aligns-partners-for-stri4society-2026"
   },
   {
+    "slug": "regional-science-collaboration-in-focus-as-nacosti-hosts-afra-stakeholders",
     "title": "Regional Science Collaboration in Focus as NACOSTI Hosts AFRA Stakeholders",
     "tag": "Regional Partnerships",
     "date": "March 2026",
     "image": "https://www.nacosti.go.ke/wp-content/uploads/2026/03/afr1-1200x726.jpeg",
     "excerpt": "AFRA project partners met to review progress and strengthen regional cooperation in nuclear science and technology.",
     "details": "The stakeholder meeting brought together policymakers, researchers, academic institutions, and partners to discuss achievements, implementation challenges, and next steps. Discussions highlighted shared capacity building and peaceful nuclear-science applications in areas such as health, agriculture, water resources, and environmental management.",
-    "href": "https://www.nacosti.go.ke/regional-science-collaboration-in-focus-as-nacosti-hosts-afra-stakeholders/"
+    "sections": [
+      {
+        "title": "Reviewing regional science projects",
+        "body": "NACOSTI hosted stakeholders working on African Regional Cooperative Agreement (AFRA) projects to review progress, share achievements and consider implementation challenges. The meeting brought together policymakers, research institutions, academia and partners working across Kenya and the wider region."
+      },
+      {
+        "title": "Applying science to development",
+        "body": "Participants discussed how regional cooperation and shared expertise support peaceful nuclear-science applications in healthcare, agriculture, water-resource management, environmental conservation and industry. The meeting also highlighted agricultural work on crop yields, soil fertility and pest management, alongside water studies relevant to arid and semi-arid areas."
+      },
+      {
+        "title": "Addressing implementation challenges",
+        "body": "Stakeholders emphasized continued investment, coordination, training and monitoring to help projects deliver lasting results. They also identified practical barriers, including limited funding, the cost of specialized equipment, procurement delays and shortages of personnel with advanced technical skills."
+      }
+    ],
+    "href": "/app/news/regional-science-collaboration-in-focus-as-nacosti-hosts-afra-stakeholders"
   }
  
 ]

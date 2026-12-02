@@ -1,6 +1,5 @@
 import {
   ArrowRight,
-  ArrowUpRight,
   CalendarDays,
   ChevronDown,
   Newspaper,
@@ -11,27 +10,6 @@ import { newsHref } from '@/lib/site-data'
 import { Reveal } from '@/components/Reveal'
 
 type NewsStory = (typeof newsStories)[number]
-
-function StoryDetails({ story }: { story: NewsStory }) {
-  return (
-    <details className="group mt-5 border-t border-white/15 pt-4">
-      <summary className="flex w-fit cursor-pointer list-none items-center gap-2 text-sm font-semibold text-accent marker:hidden">
-        <span>More details</span>
-        <ChevronDown className="size-4 transition-transform group-open:rotate-180" aria-hidden="true" />
-      </summary>
-      <div className="mt-3 space-y-4 text-sm leading-6 text-white/80">
-        <p>{story.details}</p>
-        <Link
-          to={story.href}
-          className="inline-flex items-center gap-2 font-semibold text-accent hover:underline"
-        >
-          Read full story on NACOSTI
-          <ArrowUpRight className="size-4" aria-hidden="true" />
-        </Link>
-      </div>
-    </details>
-  )
-}
 
 function StoryCard({ story, index }: { story: NewsStory; index: number }) {
   return (
@@ -67,8 +45,8 @@ function StoryCard({ story, index }: { story: NewsStory; index: number }) {
                   to={story.href}
                   className="inline-flex items-center gap-2 font-semibold text-primary hover:underline"
                 >
-                  Read full story on NACOSTI
-                  <ArrowUpRight className="size-4" aria-hidden="true" />
+                  Read full story
+                  <ArrowRight className="size-4" aria-hidden="true" />
                 </Link>
               </div>
             </details>
@@ -158,7 +136,13 @@ export function LatestNews({ showAllLink = true }: { showAllLink?: boolean }) {
                       {featured.title}
                     </h2>
                     <p className="mt-4 text-sm leading-7 text-white/75 md:text-base">{featured.excerpt}</p>
-                    <StoryDetails story={featured} />
+                    <Link
+                      to={featured.href}
+                      className="mt-6 inline-flex items-center gap-2 font-semibold text-accent hover:underline"
+                    >
+                      Read full story
+                      <ArrowRight className="size-4" aria-hidden="true" />
+                    </Link>
                   </div>
                 </article>
               </Reveal>
