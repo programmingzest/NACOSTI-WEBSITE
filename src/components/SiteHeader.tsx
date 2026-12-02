@@ -23,15 +23,17 @@ function DesktopNavigation({ onSelect }: { onSelect: () => void }) {
   return (
     <nav aria-label="Main" className="hidden min-w-0 flex-1 lg:block">
       <ul className="flex items-center justify-end gap-1">
-        {navigation.map((item) => (
-          <li key={item.label} className="group/nav relative">
-            {item.groups ? <DesktopDropdown item={item} /> : (
+        {navigation.map((item) =>
+          item.groups ? (
+            <DesktopDropdown key={item.label} item={item} />
+          ) : (
+            <li key={item.label} className="group/nav relative">
               <Link to={routeHref(item.href ?? '')} onClick={onSelect} data-analytics="navigation" className="flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-medium text-primary transition-colors hover:bg-secondary">
                 {item.label}
               </Link>
-            )}
-          </li>
-        ))}
+            </li>
+          ),
+        )}
       </ul>
     </nav>
   )

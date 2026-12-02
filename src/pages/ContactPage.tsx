@@ -108,12 +108,12 @@ export default function ContactPage() {
                   <div className="grid gap-5 sm:grid-cols-2">
                     <label className="text-sm font-semibold" htmlFor="contact-name">
                       Name
-                      <input id="contact-name" name="name" required aria-invalid={Boolean(errors.name)} aria-describedby={errors.name ? 'name-error' : undefined} className="mt-2 w-full rounded-xl border bg-background px-4 py-3 font-normal outline-none transition-colors focus:border-primary" />
+                      <input id="contact-name" name="name" autoComplete="name" required aria-invalid={Boolean(errors.name)} aria-describedby={errors.name ? 'name-error' : undefined} className="mt-2 w-full rounded-xl border bg-background px-4 py-3 font-normal outline-none transition-colors focus:border-primary" />
                       {errors.name ? <span id="name-error" className="mt-1 block text-xs text-destructive">{errors.name}</span> : null}
                     </label>
                     <label className="text-sm font-semibold" htmlFor="contact-email">
                       Email
-                      <input id="contact-email" name="email" type="email" required aria-invalid={Boolean(errors.email)} aria-describedby={errors.email ? 'email-error' : undefined} className="mt-2 w-full rounded-xl border bg-background px-4 py-3 font-normal outline-none transition-colors focus:border-primary" />
+                      <input id="contact-email" name="email" type="email" autoComplete="email" required aria-invalid={Boolean(errors.email)} aria-describedby={errors.email ? 'email-error' : undefined} className="mt-2 w-full rounded-xl border bg-background px-4 py-3 font-normal outline-none transition-colors focus:border-primary" />
                       {errors.email ? <span id="email-error" className="mt-1 block text-xs text-destructive">{errors.email}</span> : null}
                     </label>
                   </div>
