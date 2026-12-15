@@ -6,6 +6,7 @@ import { SocialIcons } from '@/components/SocialIcons'
 import { cn } from '@/lib/utils'
 import { isInternalRoute, routeHref } from '@/lib/routes'
 import { SafeDownloadLink } from '@/components/SafeDownloadLink'
+import { trackSearch } from '@/lib/analytics'
 
 const allLinks: NavLink[] = navigation.flatMap((item) =>
   item.groups
@@ -236,6 +237,7 @@ function SearchDialog({ open, onClose }: { open: boolean; onClose: () => void })
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={(e) => {
               if (e.key !== 'Enter' || e.nativeEvent.isComposing || e.keyCode === 229) return
+              trackSearch(query, results.length)
               const first = results[0]
               if (first) {
                 if (isInternalRoute(first.href)) window.location.hash = first.href

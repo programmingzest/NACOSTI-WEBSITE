@@ -8,20 +8,31 @@ import ContactPage from './pages/ContactPage'
 import NewsPage from './pages/NewsPage'
 import NewsStoryPage from './pages/NewsStoryPage'
 import './App.css'
-import { initializeAnalytics, trackEvent } from './lib/analytics'
+import { initializeAnalytics, trackEvent, trackMetadata } from './lib/analytics'
 import { FloatingActions } from './components/FloatingActions'
 import { NacostiChatbot } from './components/NacostiChatbot'
+import { FeedbackPrompt } from './components/FeedbackPrompt'
 
 function AnalyticsTracker() {
   const location = useLocation()
   useEffect(() => {
     initializeAnalytics()
-    trackEvent('page-view', `${location.pathname}${location.search}`)
+    const path = `${location.pathname}${location.search}`
+    const enteredAt = Date.now()
+    trackEvent('page-view', path)
+    trackEvent('route-view')
+    trackMetadata('route_path', path)
+    return () => {
+      const seconds = Math.max(1, Math.round((Date.now() - enteredAt) / 1000))
+      trackEvent('page-exit')
+      trackMetadata('exit_page_path', path)
+      trackMetadata('engagement_duration_seconds', String(seconds))
+    }
   }, [location])
   useEffect(() => {
     const onClick = (event: MouseEvent) => {
       const target = event.target instanceof Element ? event.target.closest<HTMLElement>('[data-analytics]') : null
-      if (target?.dataset.analytics) trackEvent(target.dataset.analytics, target.dataset.analytics)
+      if (target?.dataset.analytics) trackEvent(target.dataset.analytics)
     }
     document.addEventListener('click', onClick)
     return () => document.removeEventListener('click', onClick)
@@ -77,6 +88,7 @@ export default function App() {
       </Routes>
       <FloatingActions />
       <NacostiChatbot />
+      <FeedbackPrompt />
     </HashRouter>
   )
 }   
