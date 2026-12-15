@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Accessibility, ArrowUp, X } from 'lucide-react'
 import { cn } from '@/lib/utils'
+import { trackEvent } from '@/lib/analytics'
 
 export function FloatingActions() {
   const [showTop, setShowTop] = useState(false)
@@ -16,8 +17,14 @@ export function FloatingActions() {
     try { localStorage.setItem('nacosti-a11y', JSON.stringify(settings)) } catch { /* Persistence is optional when storage is unavailable. */ }
   }, [settings])
 
-  const toggleSetting = (key: string) => setSettings((current) => ({ ...current, [key]: !current[key] }))
-  const resetSettings = () => setSettings({})
+  const toggleSetting = (key: string) => {
+    setSettings((current) => ({ ...current, [key]: !current[key] }))
+    trackEvent(`accessibility-setting-used:${key}`)
+  }
+  const resetSettings = () => {
+    setSettings({})
+    trackEvent('accessibility-settings-reset')
+  }
   const resetFontSize = () => setSettings((current) => ({ ...current, 'large-text': false, 'small-text': false }))
   const accessibilitySettings = [
     ['large-text', 'Increase font size'], ['small-text', 'Decrease font size'], ['high-contrast', 'High contrast'],
@@ -91,7 +98,12 @@ export function FloatingActions() {
           aria-label="Accessibility settings"
           aria-controls="accessibility-panel"
           onClick={() => {
-            if (!open) window.dispatchEvent(new CustomEvent('nacosti-accessibility-open'))
+            if (!open) {
+              window.dispatchEvent(new CustomEvent('nacosti-accessibility-open'))
+              trackEvent('accessibility-widget-open')
+            } else {
+              trackEvent('accessibility-widget-close')
+            }
             setOpen((v) => !v)
           }}
           className="floating-a11y-trigger"
