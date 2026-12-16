@@ -35,6 +35,8 @@ jobs:
         run: npm ci
 
       - name: Build website
+        env:
+           VITE_CLARITY_PROJECT_ID: ${{ secrets.VITE_CLARITY_PROJECT_ID }}
         run: npm run build
 
       - name: Upload Pages artifact
